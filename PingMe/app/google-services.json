@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "625603734669",
+    "project_id": "pingme-fe6e9",
+    "storage_bucket": "pingme-fe6e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625603734669:android:f43c3a14b2b55d4b9bc6c4",
+        "android_client_info": {
+          "package_name": "com.tuilaBao03.pingme"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVD_IGTQ4hwrHBBodYcl6BlREa8FN8-PE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
