@@ -23,3 +23,4 @@ rootProject.name = "PingMe"
 include(":app")
 include(":data")
 include(":domain")
+include(":shared")

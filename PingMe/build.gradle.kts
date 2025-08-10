@@ -1,7 +1,15 @@
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
+buildscript {
+    val versions = mapOf(
+        "hilt" to "2.44",
+        "activity" to "1.8.2",
+        "retrofit" to "2.9.0"
+    )
+    extra["versions"] = versions
+}
 plugins {
-    alias(libs.plugins.android.application) apply false
-    alias(libs.plugins.kotlin.android) apply false
+    id("com.android.application") version "8.6.0" apply false
+    id("org.jetbrains.kotlin.android") version "1.9.0" apply false
     id("com.google.gms.google-services") version "4.4.3" apply false
-    alias(libs.plugins.android.library) apply false
+    id("com.android.library") version "8.6.0" apply false
+    id("com.google.dagger.hilt.android") version "2.44" apply false
 }
